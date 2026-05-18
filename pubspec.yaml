@@ -1,0 +1,52 @@
+name: care_ai
+description: "A new Flutter project for emotional support using AI."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # EL CEREBRO: IA de Gemini (Google Generative AI)
+  google_generative_ai: ^0.4.7
+  
+  # LA MEMORIA: Base de datos y Auth de Supabase
+  supabase_flutter: ^2.8.0
+
+  # LA VOZ: Lectura de texto (TTS)
+  flutter_tts: ^4.2.2
+
+  # EL OÍDO: Reconocimiento de voz (STT)
+  speech_to_text: ^7.0.0
+
+  # FORMATO DE FECHAS: Para el historial semanal
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Generador automático de íconos
+  flutter_launcher_icons: ^0.13.1
+
+# Configuración del Icono de la App
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon_care_ai.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#F5F7FF"
+  adaptive_icon_foreground: "assets/images/app_icon_care_ai.png"
+
+flutter:
+  uses-material-design: true
+
+  # Registro de recursos visuales
+  assets:
+    - assets/images/app_icon_care_ai.png
